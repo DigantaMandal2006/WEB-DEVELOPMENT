@@ -1,23 +1,24 @@
-# Web Development 🌐
+# 🌐 Web Development
 
 Welcome to my Web Development Repository!
 
-This repository contains my web development practice, projects, and experiments covering both frontend and backend development.
+This repository documents my web development learning journey, including frontend and backend development, projects, practice work, and experiments.
 
-## What You'll Find
-- Frontend Development
-- Backend Development
-- Web Projects
-- Practice Work
-- Learning Experiments
+## 📈 Daily Progress
 
-## Goals
-- Improve web development skills.
-- Build interactive and responsive websites.
-- Learn full-stack development.
-- Work on practical projects.
+I will regularly update this repository with my daily learning progress, coding practice, new concepts, and projects.
 
-## Author
+My goal is to stay consistent, improve my skills every day, and track my growth as a web developer.
+
+## 🎯 Goals
+- Learn and practice web development.
+- Build projects and improve problem-solving skills.
+- Explore frontend and backend development.
+- Maintain daily consistency.
+- Track my learning journey.
+
+## 👨‍💻 Author
+
 **Diganta Mandal**
 
 - GitHub: [DigantaMandal2006](https://github.com/DigantaMandal2006)
@@ -25,4 +26,4 @@ This repository contains my web development practice, projects, and experiments 
 
 ---
 
-⭐ Learning, Building, and Improving!
+**Learn Daily. Build Daily. Improve Daily. 🚀**
