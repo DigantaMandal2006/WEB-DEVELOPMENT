@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Picture Element</title>
+</head>
+<body>
+
+    <h2>Responsive Nature Image</h2>
+
+    <picture>
+
+        <!-- For mobile screens -->
+        <source
+            srcset="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+            media="(max-width: 600px)">
+
+        <!-- For tablet screens -->
+        <source
+            srcset="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900"
+            media="(max-width: 1000px)">
+
+        <!-- For desktop and fallback -->
+        <img
+            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200"
+            alt="Beautiful nature landscape"
+            width="500">
+
+    </picture>
+
+</body>
+</html>
