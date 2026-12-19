@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vertical Zebra Table</title>
+
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid black;
+            text-align: center;
+        }
+
+        td:nth-child(even), th:nth-child(even) {
+            background-color: lightblue;
+        }
+
+        td:nth-child(odd), th:nth-child(odd) {
+            background-color: white;
+        }
+
+        td:hover, th:hover {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align: center;">Employee Information</h1>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+        </tr>
+
+        <tr>
+            <td>Rahul</td>
+            <td>20</td>
+            <td>Kolkata</td>
+        </tr>
+
+        <tr>
+            <td>Amit</td>
+            <td>21</td>
+            <td>Delhi</td>
+        </tr>
+
+        <tr>
+            <td>Rohan</td>
+            <td>22</td>
+            <td>Mumbai</td>
+        </tr>
+    </table>
+
+</body>
+</html>
